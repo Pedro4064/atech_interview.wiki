@@ -72,4 +72,7 @@ Between each pair, we calculate the coordinate that results in the largest area 
 
 ![](./diagrams/result_2.png)
 Continuing the walk until the next cell with a `1` to be considered the root we finally end up with the rectangle shown above (which has an area larger than the previous).
+
 # Improvements
+
+The biggest improvement that can be done is to keep record of the largest edge from both the `down` and `right` searches for all the nodes, and as soon as we find a cell with a `1` in our walk we first check to see if it was already searched, avoiding re-computing (much like a dynamic programming problem).
