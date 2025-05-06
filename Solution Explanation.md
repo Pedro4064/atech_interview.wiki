@@ -38,4 +38,12 @@ Algorithms in general can get abstract really quickly, specially if we are deali
 
 ## Simple Example
 
+![](./diagrams/matriz.png)
+
+For this simple example, let us start with the matrix above.
+
+The first thing we do is "walk" until we find a `1`:
+
+![](./diagrams/walk.png)
+
 # Improvements
