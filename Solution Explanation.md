@@ -46,4 +46,12 @@ The first thing we do is "walk" until we find a `1`:
 
 ![](./diagrams/walk.png)
 
+Since we found a `1`, we can start our search. All the searches start by analyzing the down direction:
+
+![](./diagrams/1_analysis.png)
+
+Since the node on the "down" direction is zero, the result of the analysis is the coordinates of the previous cell itself (in our case the cell `(1,1)`).
+
+![](./diagrams/2_analysis.png)
+
 # Improvements
