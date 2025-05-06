@@ -62,4 +62,14 @@ Again, since the bottom search is done (from the cell `(1,2)`) we move on to the
 
 ![](./diagrams/n_analysis.png)
 
+Following the same logic described previously, we propagate the result back to the root node `(1,1)`.
+
+![](./diagrams/result_1.png)
+
+Since the bottom search resulted in `{x:0, y:1}, {x:0, y:1}`, the maximum allowed y coordinate is `1`, therefore we limit the result of the right search to be `{x:2, y:1}, {x:2, y:1}` rather than `{x:2, y:2}, {x:2, y:1}`. 
+
+Between each pair, we calculate the coordinate that results in the largest area and from those the edge that results in the overall largest rectangle (in this case being `{x:2, y:1}` with the root corner as `{x:0, y:1}`).
+
+![](./diagrams/result_2.png)
+Continuing the walk until the next cell with a `1` to be considered the root we finally end up with the rectangle shown above (which has an area larger than the previous).
 # Improvements
