@@ -50,8 +50,16 @@ Since we found a `1`, we can start our search. All the searches start by analyzi
 
 ![](./diagrams/1_analysis.png)
 
-Since the node on the "down" direction is zero, the result of the analysis is the coordinates of the previous cell itself (in our case the cell `(1,1)`).
+Since the node on the "down" direction is zero, the result of the analysis is the coordinates of the previous cell itself (in our case the cell `(0,1)`).
 
 ![](./diagrams/2_analysis.png)
+
+Since the search of the bottom cell is done, we move on to the search starting on the right cell. Repeating the process, we analyze the bottom of the cell `(1,1)`, that is the cell `(1,2)`, which in turn is the edge of the map and therefore returns the coordinates to itself in both fields.
+
+![](./diagrams/3_analysis.png)
+
+Again, since the bottom search is done (from the cell `(1,2)`) we move on to the analysis of the cell to its right `(2,2)`, which in turn is both on the edge of the map (in the bottom direction) as well has a zero as on its right (receiving, therefore, itself from both analysis).
+
+![](./diagrams/n_analysis.png)
 
 # Improvements
